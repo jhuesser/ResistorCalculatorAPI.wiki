@@ -1,0 +1,1 @@
+Visit <https://widerstandsberechner.ch> for more informations | Created by Jonas Hüsser
